@@ -22,7 +22,7 @@
 
 ### GitHub Pages
 
-- - [Catppuccin Startpage](https://github.com/pivoshenko/catppuccin-startpage) - Aesthetic and clean startpage in Catppuccin style, hosted on GitHub Pages.
+- [Catppuccin Startpage](https://github.com/pivoshenko/catppuccin-startpage) - Aesthetic and clean startpage in Catppuccin style, hosted on GitHub Pages.
 - [Chevron](https://github.com/kholmogorov27/chevron) - Chevron is an animated, minimalistic and highly customisable startpage. Available in Static, Hosted and Github Pages options.
 - [GTA-SA Menu Startpage](https://github.com/wjkba/gta-sa-menu-startpage) - Start page that looks like the iconic GTA San Andreas menu.
 - [Minime](https://github.com/yashchaudhari008/minime) - Minimalistic homepage with tabular bookmarks.
@@ -69,6 +69,7 @@
 - [grtcdr's startpages](https://github.com/grtcdr/startpages) - grtcdr's awesome collection of clean, good looking, startpages. Love the Nodric one!
 - [hajimari](https://github.com/toboshii/hajimari) - Hajimari is a beautiful & customizable browser startpage/dashboard with Kubernetes application discovery.
 - [HeavyRain266's Startpage](https://github.com/HeavyRain266/startpage) - Yet another minimal startpage
+- [Home Page OS](https://github.com/chengmarc/home-page-os) - Browser bookmarks laid out as a macOS-style desktop, with a dock, draggable icons and app search.
 - [HomeTerm](https://github.com/Jaredk3nt/HomeTerm) - A homepage disguised as a toy terminal.
 - [Jaredk3nt's homepage](https://github.com/Jaredk3nt/homepage) - Custom homepage for use locally in browser.
 - [Minimal-StartPage](https://github.com/Nimplex/Minimal-StartPage) - Minimalistic light/darkish startpage
