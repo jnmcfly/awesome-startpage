@@ -106,6 +106,7 @@
 
 ### Firefox Add-Ons
 
+- [Quick Dial NG](https://addons.mozilla.org/firefox/addon/quick-dial-ng/) - Speed dial made from a Firefox bookmarks folder, with folders, themes and wallpapers.
 - [startpage](https://addons.mozilla.org/en-US/firefox/addon/square-startpage/) - Overrides the browser's newtab-page with a custom startpage.
 
 ## Links
