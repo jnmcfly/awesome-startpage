@@ -106,6 +106,7 @@
 
 ### Firefox Add-Ons
 
+- [Lemonice Pixel](https://addons.mozilla.org/addon/lemonice-pixel/) - Keyboard-first Firefox start page with native bookmarks, customizable keycaps, and local search.
 - [startpage](https://addons.mozilla.org/en-US/firefox/addon/square-startpage/) - Overrides the browser's newtab-page with a custom startpage.
 
 ## Links
