@@ -96,6 +96,7 @@
 - [deepjyoti30's Startpage](https://github.com/deepjyoti30/startpage) - A minimal starpage for Chrome and Firefox.
 - [Derigo Dash](https://chrome.google.com/webstore/detail/derigo-dash/aiadgflpmkcihappkfkbgehghkiadnip) - Customize your browser startpage with a user friendly interface
 - [hexagonTab](https://chrome.google.com/webstore/detail/hexagontab/hjapnkiokjkamfjenbdagacmpkobjlgi) - Save bookmarks to your start page on a unique hexagonal grid. Also available for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/hexagontab/)
+- [Hostux.page](https://chromewebstore.google.com/detail/hostuxpage/jbdgpbfcomjajdfipnmcehmnlgjoocam) - Photo wallpapers that follow the time of day and the season, with a clock, local weather, links and notes. No account needed. Also available for [Firefox](https://addons.mozilla.org/firefox/addon/hostux-page/).
 - [KeyJump](https://chromewebstore.google.com/detail/keyjump/ndlbcilgloocaeigaflfcojdooomhake) - Keyboard-first new tab: press one key to open a site, folder or search. Themes, wallpapers, an on-page overlay, and optional sync. Also available for [Firefox](https://addons.mozilla.org/firefox/addon/keyjump/).
 - [mue](https://github.com/mue/mue) - Fast, open and free-to-use new tab page for modern browsers.
 - [New Tab Redirect](https://chrome.google.com/webstore/detail/new-tab-redirect/icpgjfneehieebagbmdbhnlpiopdcmna) - Allows a user to provide the URL of the page that loads in a new tab.
